@@ -1,0 +1,34 @@
+{
+  "BIXOLON SRP-350III": {
+    "name": "BIXOLON SRP-350III",
+    "ip": "192.168.100.54",
+    "port": 9100,
+    "is_active": true,
+    "timeout": 6,
+    "max_width": 80
+  },
+  "CITIZEN CT-S310": {
+    "name": "CITIZEN CT-S310",
+    "ip": "192.168.100.53",
+    "port": 9100,
+    "is_active": true,
+    "timeout": 7,
+    "max_width": 58
+  },
+  "EPSON TM-T20III": {
+    "name": "EPSON TM-T20III",
+    "ip": "192.168.100.51",
+    "port": 9100,
+    "is_active": true,
+    "timeout": 5,
+    "max_width": 48
+  },
+  "XPRINTER D-200N": {
+    "name": "XPRINTER D-200N",
+    "ip": "192.168.100.50",
+    "port": 9100,
+    "is_active": true,
+    "timeout": 15,
+    "max_width": 80
+  }
+}
